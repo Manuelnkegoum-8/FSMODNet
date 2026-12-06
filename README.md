@@ -138,7 +138,7 @@ Performance evaluated on novel classes ($nAP_{50}$) on the **FLIR** and **M3FD**
 
     
 ## 📌 Citation
-```
+```bibtex
 @article{nkegoum2026fsmodnet,
   title={Fsmodnet: A closer look at few-shot detection in multispectral data},
   author={Nkegoum, Manuel and Pham, Minh-Tan and Fromont, {\'E}lisa and Avignon, Bruno and Lef{\`e}vre, S{\'e}bastien},
