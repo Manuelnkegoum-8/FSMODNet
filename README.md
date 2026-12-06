@@ -6,6 +6,10 @@
 
 Official implementation of **"FSMODNet: A Closer Look at Few-Shot Detection in Multispectral Data"**.
 
+## 🔥 Updates
+
+- [2026-01-11] FSMODNet: A Closer Look at Few-Shot Detection in Multispectral Data** has been accepted by **IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing**. [Link](https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.sciencedirect.com/science/article/pii/S0262885626002593&ved=2ahUKEwigkpiV-76YAxVgK_sDHVTPDGYQFnoECCQQAQ&usg=AOvVaw1pUUy5cReSxfmBiR3BM5NX)
+
 
 ## 📄 Introduction
 
@@ -134,7 +138,16 @@ Performance evaluated on novel classes ($nAP_{50}$) on the **FLIR** and **M3FD**
 
     
 ## 📌 Citation
-
+```
+@article{nkegoum2026fsmodnet,
+  title={Fsmodnet: A closer look at few-shot detection in multispectral data},
+  author={Nkegoum, Manuel and Pham, Minh-Tan and Fromont, {\'E}lisa and Avignon, Bruno and Lef{\`e}vre, S{\'e}bastien},
+  journal={Image and Vision Computing},
+  pages={106152},
+  year={2026},
+  publisher={Elsevier}
+}
+```
 
 
 ## 👍 Acknowledgements
